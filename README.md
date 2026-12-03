@@ -1,5 +1,7 @@
 <h1 align='center'>node-red-dronesense2cot</h1>
 
+**Version:** 1.0.1
+
 <p align='center'>A node red flow using Axon Air / Dronesense's API key in order to generate COT messages to be sent to a TAK server</p>
 
 <p align='center'>Pulls drone location, details, and link to video stream.</p>
